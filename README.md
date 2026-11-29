@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PedroZappa/PedroZappa/main/assets/terminal-set.svg" alt="Animated tmux session: a pixel parrot in pane 0 and a Strudel live-coding REPL in pane 1" width="100%" />
-
   <h1 align="center">Pedro Zappa</h1>
   <p align="center"><strong>musician <code>||</code> developer</strong> — exploring creativity through software development.</p>
-  <p align="center"><code>bash</code> · <code>vim</code> · <code>tmux</code> · <code>C/C++</code> · <code>Python</code> · <code>TypeScript</code> · <code>JUCE</code> · <code>Strudel</code></p>
+  <p align="center"><code>bash</code> · <code>vim</code> · <code>tmux</code> · <code>C/C++</code> · <code>Python</code> · <code>TypeScript</code> · <code>Strudel</code></p>
+
+  <img src="https://raw.githubusercontent.com/PedroZappa/PedroZappa/main/assets/terminal-set.svg" alt="Animated tmux session: a pixel parrot in pane 0 and a Strudel live-coding REPL in pane 1" width="100%" />
 </div>
 
 ## `stats --langs`
