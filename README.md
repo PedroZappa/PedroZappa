@@ -112,20 +112,6 @@
 
 ---
 
-## `patch.js` — the loop in pane 1
-
-```js
-note("c e g b")
-  .slow(2)
-  .sine()
-  .room(0.4)
-  .gain(0.8)
-```
-
-[↗ open this patch in strudel.cc](https://strudel.cc/#bm90ZSgiYyBlIGcgYiIpCiAgLnNsb3coMikKICAuc2luZSgpCiAgLnJvb20oMC40KQogIC5nYWluKDAuOCk%3D) · [↗ parrot.live](https://parrot.live)
-
----
-
 <div align="center">
   <sub>built with bash, neovim, tmux and a suspicious amount of coffee ☕</sub>
 </div>
