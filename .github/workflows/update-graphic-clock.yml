@@ -1,0 +1,31 @@
+name: Refresh graphic clock
+
+on:
+  schedule:
+    # GitHub Actions cron runs in UTC and fires at most once every 5 minutes.
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update clock timestamp
+        run: bash scripts/update-graphic-clock.sh
+
+      - name: Commit if the timestamp changed
+        run: |
+          if git diff --quiet -- assets/terminal-set.svg; then
+            echo "Clock already current; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terminal-set.svg
+          git commit -m "chore: refresh graphic clock [skip ci]"
+          git push

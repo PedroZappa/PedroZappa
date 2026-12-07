@@ -581,9 +581,29 @@
       <text x="398" y="597" font-size="13" fill="#8b949e">"musician || developer"</text>
       <rect x="928" y="566" width="142" height="50" fill="#b7791f"/>
       <rect x="1070" y="566" width="70" height="50" fill="#3d4757"/>
-      <text x="999" y="597" text-anchor="middle" font-size="13" fill="#1a1300">29 Nov 21:32</text>
+      <text id="clock" x="999" y="597" text-anchor="middle" font-size="13" fill="#1a1300">07 Dec 11:05</text>
       <text x="1105" y="597" text-anchor="middle" font-size="12" fill="#c9d1d9">128 BPM</text>
     </g>
     <rect width="1140" height="616" rx="14" fill="none" stroke="#30384a" stroke-width="1.5"/>
   </g>
+
+  <!-- Live clock when the SVG is opened directly or embedded with <object>/<embed>.
+       Browsers do not run scripts in <img>, so GitHub keeps the static fallback
+       that scripts/update-graphic-clock.sh refreshes. -->
+  <script type="text/javascript"><![CDATA[
+    (function () {
+      var clock = document.getElementById('clock');
+      if (!clock) return;
+      var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+                    'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      function pad(n) { return n < 10 ? '0' + n : String(n); }
+      function tick() {
+        var now = new Date();
+        clock.textContent = pad(now.getDate()) + ' ' + months[now.getMonth()] +
+                            ' ' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+  ]]></script>
 </svg>
