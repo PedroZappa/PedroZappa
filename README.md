@@ -1,5 +1,4 @@
 <div align="center">
-  <h1 align="center">Pedro Zappa</h1>
   <p align="center"><strong>musician <code>||</code> developer</strong> — exploring creativity through software development.</p>
   <p align="center"><code>bash</code> · <code>vim</code> · <code>tmux</code> · <code>C/C++</code> · <code>Python</code> · <code>TypeScript</code> · <code>Strudel</code></p>
 
